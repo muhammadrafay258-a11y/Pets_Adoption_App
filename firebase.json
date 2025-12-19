@@ -1,0 +1,31 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "petadoptionlostandfound",
+          "appId": "1:911651770316:android:51a8529af8143ebc1d1769",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "petadoptionlostandfound",
+          "configurations": {
+            "android": "1:911651770316:android:51a8529af8143ebc1d1769",
+            "ios": "1:911651770316:ios:ba2248a451717ac11d1769",
+            "macos": "1:911651770316:ios:ba2248a451717ac11d1769",
+            "web": "1:911651770316:web:d8c55fcadb061f101d1769",
+            "windows": "1:911651770316:web:4a4f1cc1fafe36d01d1769"
+          }
+        }
+      }
+    }
+  },
+  "firestore": {
+    "database": "(default)",
+    "location": "nam5",
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
+  }
+}
